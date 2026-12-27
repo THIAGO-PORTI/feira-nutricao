@@ -1,19 +1,36 @@
-# 🥗 Feira, site de nutrição
+# 🥗 Feira, site e sistema para nutricionista
 
-A pessoa monta o prato com comida da região e já sai com a lista de feira. A nutricionista acompanha tudo no painel.
+Um projeto com duas partes separadas: o **site**, que atrai o paciente (é o que o público vê), e o **sistema**, onde o profissional trabalha.
 
-**🔗 Demonstração:** https://thiago-porti.github.io/feira-nutricao/
+| Parte | Para quem | Onde está | Abrir |
+|---|---|---|---|
+| 🌐 Site | Quem procura atendimento | `index.html` | https://thiago-porti.github.io/feira-nutricao/ |
+| 🗂️ Sistema | O profissional | `sistema/index.html` | https://thiago-porti.github.io/feira-nutricao/sistema/ |
 
-![Tela do projeto](preview.jpg)
+**Como as duas se ligam:** o pedido enviado pelo site aparece na tela Pedidos do sistema.
 
 ---
 
-## 📊 Funcionalidades
+## 🌐 Site do paciente
+
+![Site](preview.jpg)
 
 - Prato interativo para café, almoço e jantar
-- Frutas da época e receitas
-- Planos prontos para enviar no WhatsApp
-- Pedido de atendimento que aparece no painel
+- Lista de feira pronta para copiar ou mandar no WhatsApp
+- Frutas da época, receitas e dúvidas comuns
+- Formulário para pedir consulta
+
+---
+
+## 🗂️ Sistema da nutricionista
+
+![Sistema](sistema/preview.jpg)
+
+- Agenda com aviso de horário ocupado
+- Ficha com alergias, histórico, peso e cintura
+- Plano alimentar com modelos, trocas e envio pelo WhatsApp
+- Relatório de cada paciente e relatório do mês, para imprimir
+- Financeiro com valores recebidos e em aberto
 
 ---
 
@@ -25,13 +42,13 @@ HTML, CSS e JavaScript puro, sem etapa de build.
 
 ## ⚙️ Como Executar
 
-Abra `index.html` no navegador.
+Na pasta do projeto, rode `python -m http.server 8000` e abra http://localhost:8000.
 
 ---
 
 ## 📝 Observações
 
-Pessoas e dados são fictícios. Tudo fica só no navegador de quem usa: é uma demonstração, sem servidor.
+É uma demonstração com pessoas fictícias. Os dados ficam só no navegador de quem usa, então os pedidos só chegam ao sistema aberto no mesmo navegador. Para uso real, é preciso acrescentar login e banco de dados.
 
 ---
 
